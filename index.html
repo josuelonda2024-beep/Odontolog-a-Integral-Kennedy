@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odontología Integral Kennedy | Clínica Dental en Guayaquil</title>
+<meta name="description" content="Clínica dental en la Kennedy, Guayaquil. Implantes, diseño de sonrisa, ortodoncia invisible y limpieza profunda. Agenda por WhatsApp.">
+<style>
+:root{--blue:#0066CC;--blue-d:#004f9f;--blue-l:#e8f2fc;--gray:#f4f6f8;--text:#1f2933;--muted:#667085;--wa:#25D366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e5e9ee}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--blue);font-size:.95rem;line-height:1.15}
+.brand svg{flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:600 .95rem inherit;font-family:inherit;padding:12px 18px;border-radius:999px;transition:.2s}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{filter:brightness(.93)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-d)}
+.btn-sm{padding:10px 14px;font-size:.88rem}
+.hero{background:linear-gradient(160deg,var(--blue-l),#fff 70%);padding:44px 0 36px;text-align:center}
+.hero h1{font-size:1.9rem;line-height:1.2;color:var(--blue-d);margin-bottom:12px}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto 22px}
+.tag{display:inline-block;background:#fff;border:1px solid #cfe2f6;color:var(--blue);padding:4px 12px;border-radius:999px;font-size:.8rem;font-weight:600;margin-bottom:14px}
+section{padding:44px 0}
+.gray{background:var(--gray)}
+h2{font-size:1.5rem;color:var(--blue-d);margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:24px}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.card{background:#fff;border:1px solid #e5e9ee;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 3px rgba(16,24,40,.05);transition:.2s}
+.card:hover{box-shadow:0 8px 24px rgba(0,102,204,.12);transform:translateY(-2px)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--blue-l);display:grid;place-items:center;font-size:1.4rem}
+.card h3{font-size:1.1rem}
+.card p{color:var(--muted);font-size:.93rem}
+.price{font-weight:700;color:var(--blue);font-size:1.05rem}
+.price small{font-weight:400;color:var(--muted)}
+.more{background:none;border:0;color:var(--blue);font:600 .88rem inherit;font-family:inherit;text-align:left;cursor:pointer;padding:0}
+.det{display:none;font-size:.9rem;color:var(--text);background:var(--gray);border-radius:10px;padding:10px 12px}
+.card.open .det{display:block}
+.card .btn{margin-top:auto}
+.info{display:grid;gap:16px;grid-template-columns:1fr}
+.box{background:#fff;border:1px solid #e5e9ee;border-radius:16px;padding:20px}
+.box h3{color:var(--blue-d);margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td{padding:9px 0;border-bottom:1px solid #eef1f4}
+td:last-child{text-align:right;font-weight:600}
+tr.today td{color:var(--blue)}
+.status{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;font-size:.82rem;font-weight:600}
+.on{background:#e3f8ec;color:#117a3d}.off{background:#fdecec;color:#b42318}
+iframe{width:100%;height:260px;border:0;border-radius:12px;margin-top:12px}
+footer{background:var(--blue-d);color:#dbe9f8;text-align:center;padding:26px 0;font-size:.85rem}
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.hide-m{display:none}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:2.4rem}.info{grid-template-columns:1fr 1fr}.hide-m{display:inline}.brand{font-size:1.05rem}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}.hero{padding:70px 0 56px}.hero h1{font-size:2.9rem}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap bar">
+  <a href="#inicio" class="brand" aria-label="Odontología Integral Kennedy">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="#0066CC"><path d="M12 21c-1.2 0-1.6-1.6-2-3.2-.4-1.6-.9-3-2.3-3C5.6 14.8 4 12.6 4 9.5 4 6.5 6 4.5 8.4 4.5c1.4 0 2.4.5 3.6.5s2.2-.5 3.6-.5C18 4.5 20 6.5 20 9.5c0 3.1-1.6 5.3-3.7 5.3-1.4 0-1.9 1.4-2.3 3C13.6 19.4 13.2 21 12 21z"/></svg>
+    <span>Odontología Integral<br>Kennedy</span>
+  </a>
+  <a id="waHeader" class="btn btn-wa btn-sm" target="_blank" rel="noopener">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.8 11.8 0 0 0 2.1 17.800L1 23l5.3-1.400A11.8 11.8 0 0 0 12 23c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.3-7.700zM12 21a9.8 9.8 0 0 1-5-1.400l-.4-.2-3.1.8.8-3-.2-.4A9.8 9.8 0 1 1 12 21zm5.4-7.300c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.100a8 8 0 0 1-4-3.500c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.9 14.9 0 0 0 5.7 5c2.1.9 2.1.6 2.5.6.8-.1 1.8-.7 2-1.400s.2-1.3.2-1.4-.3-.2-.6-.3z"/></svg>
+    <span>WhatsApp<span class="hide-m"> directo</span></span>
+  </a>
+</div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <span class="tag">Clínica dental · Kennedy, Guayaquil</span>
+    <h1>Tu sonrisa, en manos de especialistas</h1>
+    <p>Tratamientos odontológicos modernos con atención cercana. Agenda tu valoración en minutos por WhatsApp.</p>
+    <a id="waHero" class="btn btn-blue" target="_blank" rel="noopener">Agendar valoración</a>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <h2>Nuestros tratamientos</h2>
+    <p class="sub">Precios referenciales. El valor final se confirma tras la valoración clínica.</p>
+    <div class="grid" id="catalogo"></div>
+  </div>
+</section>
+
+<section class="gray" id="ubicacion">
+  <div class="wrap">
+    <h2>Horarios y ubicación</h2>
+    <p class="sub">Te esperamos en la Kennedy, norte de Guayaquil.</p>
+    <div class="info">
+      <div class="box">
+        <h3>🕒 Horarios de atención</h3>
+        <span id="estado" class="status"></span>
+        <table id="horarios"></table>
+      </div>
+      <div class="box">
+        <h3>📍 Cómo llegar</h3>
+        <p id="dir"></p>
+        <iframe loading="lazy" title="Mapa Kennedy, Guayaquil" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Ciudadela+Kennedy,+Guayaquil,+Ecuador&output=embed"></iframe>
+        <a id="mapLink" class="btn btn-blue btn-sm" style="margin-top:12px" target="_blank" rel="noopener">Abrir en Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Odontología Integral Kennedy · Guayaquil, Ecuador<br>Los precios son referenciales y no constituyen una cotización final.</div>
+</footer>
+
+<a id="waFab" class="fab" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.8 11.8 0 0 0 2.1 17.800L1 23l5.3-1.400A11.8 11.8 0 0 0 12 23c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.3-7.700zm-3.1 10.200c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.100a8 8 0 0 1-4-3.500c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.9 14.9 0 0 0 5.7 5c2.1.9 2.1.6 2.5.6.8-.1 1.8-.7 2-1.400s.2-1.3.2-1.4-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+/* ====== CONFIGURACIÓN: edita aquí ====== */
+const CONFIG = {
+  whatsapp: "593999999999",           // Formato internacional sin + ni espacios (593 + número sin el 0)
+  clinica: "Odontología Integral Kennedy",
+  direccion: "Ciudadela Kennedy, norte de Guayaquil (agrega calle principal y referencia)",
+  mapaQuery: "Ciudadela Kennedy, Guayaquil, Ecuador",
+  // 0=Domingo ... 6=Sábado ; null = cerrado
+  horarios: {
+    1:["09:00","19:00"],2:["09:00","19:00"],3:["09:00","19:00"],
+    4:["09:00","19:00"],5:["09:00","19:00"],6:["09:00","13:00"],0:null
+  }
+};
+const SERVICIOS = [
+  {icon:"🦷",nombre:"Implantes Dentales",precio:"Desde $650",nota:"por implante",desc:"Reemplaza piezas perdidas con una solución fija y duradera.",det:"Incluye valoración y plan de tratamiento. El precio depende de la zona, el hueso disponible y la corona."},
+  {icon:"✨",nombre:"Diseño de Sonrisa",precio:"Desde $250",nota:"por pieza",desc:"Mejora forma, color y armonía de tu sonrisa con carillas.",det:"Se define tras evaluar tu caso. Puede incluir blanqueamiento y carillas de resina o porcelana."},
+  {icon:"😁",nombre:"Ortodoncia Invisible",precio:"Desde $1.800",nota:"tratamiento",desc:"Alineadores transparentes, discretos y removibles.",det:"La duración y el costo varían según la complejidad. Requiere estudio y escaneo previo."},
+  {icon:"🪥",nombre:"Limpieza Profunda",precio:"Desde $35",nota:"sesión",desc:"Eliminación de sarro y placa para encías sanas.",det:"Recomendada cada 6 meses. Incluye profilaxis y revisión general."}
+];
+/* ======================================== */
+
+const wa = (txt)=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+const saludo = `Hola ${CONFIG.clinica}, quisiera agendar una valoración. ¿Qué horarios tienen disponibles?`;
+["waHeader","waHero","waFab"].forEach(id=>document.getElementById(id).href=wa(saludo));
+
+const cat=document.getElementById("catalogo");
+SERVICIOS.forEach((s,i)=>{
+  const msg=`Hola ${CONFIG.clinica}, me interesa agendar: ${s.nombre} (${s.precio} ${s.nota}, referencial). ¿Qué fechas y horarios tienen disponibles? Gracias.`;
+  const el=document.createElement("article");
+  el.className="card";
+  el.innerHTML=`<div class="ico">${s.icon}</div><h3>${s.nombre}</h3><p>${s.desc}</p>
+  <div class="price">${s.precio} <small>/ ${s.nota}</small></div>
+  <button class="more" aria-expanded="false" aria-controls="d${i}">Ver más detalles +</button>
+  <div class="det" id="d${i}">${s.det}</div>
+  <a class="btn btn-wa" target="_blank" rel="noopener" href="${wa(msg)}">Agendar este tratamiento</a>`;
+  const b=el.querySelector(".more");
+  b.onclick=()=>{const o=el.classList.toggle("open");b.textContent=o?"Ocultar detalles −":"Ver más detalles +";b.setAttribute("aria-expanded",o)};
+  cat.appendChild(el);
+});
+
+const dias=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"];
+const hoy=new Date().getDay();
+const h12=t=>{let[h,m]=t.split(":").map(Number);return `${h}:${String(m).padStart(2,"0")}`};
+document.getElementById("horarios").innerHTML=[1,2,3,4,5,6,0].map(d=>{
+  const r=CONFIG.horarios[d];
+  return `<tr class="${d===hoy?"today":""}"><td>${dias[d]}</td><td>${r?`${h12(r[0])} – ${h12(r[1])}`:"Cerrado"}</td></tr>`}).join("");
+
+(function(){
+  const now=new Date(),r=CONFIG.horarios[now.getDay()],m=now.getHours()*60+now.getMinutes();
+  const toM=t=>{const[a,b]=t.split(":").map(Number);return a*60+b};
+  const open=r&&m>=toM(r[0])&&m<toM(r[1]);
+  const e=document.getElementById("estado");
+  e.textContent=open?"● Abierto ahora":"● Cerrado ahora";
+  e.className="status "+(open?"on":"off");
+})();
+
+document.getElementById("dir").textContent=CONFIG.direccion;
+document.getElementById("mapLink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CONFIG.mapaQuery);
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
